@@ -12,7 +12,7 @@
 ### # Card Styles
 * **.cardSection** - class for the container for each selection (includes card container and title)
 * **.title** - class for the title of a card section
-* **.cardContainer** - class for the card container
+* **.cardContainer** - class for the card container (this is an additional class for the Container component)
 * **.card** - class for the cards
 * **.selectedState** - class for the selected items
 * **.cardImage** - class for the image of the cards
