@@ -12,13 +12,16 @@ Each Component will have its own css file, page styles are done in the App.css f
 * **a** - element for submit button
 * **.submit** - class for submit button
 
-### # Card Styles (src/Components/Card.css)
+### # Card Container Styles (src/Components/CardContianer.css)
 * **.cardSection** - class for the container for each selection (includes card container and title)
 * **.title** - class for the title of a card section
+
+### # Card Styles (src/Components/Card.css)
 * **.card** - class for the cards
-* **.selectedState** - class for the selected items
 * **.cardImage** - class for the image of the cards
-* **.cardValue** - class for the value of the card 
+* **.cardValue** - class for the value of the card
+* **.cardDescription** - class for the description of the card
+* **.selectedState** - class for the selected items
 
 Form Styles
 * **.infoSection** - class for containers for the different sections
