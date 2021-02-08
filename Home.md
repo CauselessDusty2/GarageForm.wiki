@@ -1,6 +1,8 @@
 # Welcome to the GarageForm wiki!
 ## # Style Guide
 
+Most styling is done in the App.css file, but there are other files, the styles will note which file if it is not in App.css
+
 ### Body Styles
 * **.container** - styles for containers for all sections (style in /src/Components/Container.css)
 
