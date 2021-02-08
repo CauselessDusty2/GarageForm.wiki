@@ -1,20 +1,20 @@
 # Welcome to the GarageForm wiki!
 ## # Style Guide
 
-Most styling is done in the App.css file, but there are other files, the styles will note which file if it is not in App.css
+Each Component will have its own css file, page styles are done in the App.css file
 
 ### Body Styles
 * **.container** - styles for containers for all sections (style in /src/Components/Container.css)
+* **.cardContainer** - class for the card container (this is an additional class for the Container component)
 
 ### Button Styles
 * **#toggleButton** - id for the toggle button to toggle between advanced and basic
 * **a** - element for submit button
 * **.submit** - class for submit button
 
-### # Card Styles
+### # Card Styles (src/Components/Card.css)
 * **.cardSection** - class for the container for each selection (includes card container and title)
 * **.title** - class for the title of a card section
-* **.cardContainer** - class for the card container (this is an additional class for the Container component)
 * **.card** - class for the cards
 * **.selectedState** - class for the selected items
 * **.cardImage** - class for the image of the cards
