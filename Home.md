@@ -2,9 +2,7 @@
 ## # Style Guide
 
 ### Body Styles
-* **#quoteBody** - id for the container for the whole quote section
-* **#basicSection** - id for the container around all of the basic selection options
-* **#advancedSection** - id for the container around all of the advanced selection options
+* **.container** - styles for containers for all sections (style in /src/Components/Container.css)
 
 ### Button Styles
 * **#toggleButton** - id for the toggle button to toggle between advanced and basic
