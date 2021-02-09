@@ -20,7 +20,7 @@ Each Component will have its own css file, page styles are done in the App.css f
 * **.cardContainerTitle** - class for the title of a card section
 * **.cardContainerSummary** - class for the summary of the container
 * **.cardContainer** - class for the description of the container
-* **.selectedState - !!passed to card and styled in card
+* **.selectedState** - !!passed to card and styled in card
 * **.textInput** - class for the text input fields of a card
 
 ### # Card Styles (src/Components/Card.css)
