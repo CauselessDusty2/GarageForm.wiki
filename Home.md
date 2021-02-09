@@ -4,8 +4,7 @@
 Each Component will have its own css file, page styles are done in the App.css file
 
 ### Body Styles
-* **.container** - styles for containers for all sections (style in /src/Components/Container.css)
-* **.cardContainer** - class for the card container (this is an additional class for the Container component)
+
 
 ### Button Styles
 * **#toggleButton** - id for the toggle button to toggle between advanced and basic
