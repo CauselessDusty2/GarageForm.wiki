@@ -3,8 +3,17 @@
 
 Each Component will have its own css file, page styles are done in the App.css file
 
-### Body Styles
-
+### App Styles (/App.css)
+* **Body** - The body of the page
+* **label** - style for labels
+* **#root** - The react section
+* **#appContainer** - style for the container of the landing page
+* **.infoSection** - additional class for the styling the container component
+* **.textInput** - class for the text input fields
+* **.childSelection** - class for a child selection (a selection showing only when another section has been selected)
+* **.childSelection2** - class for a 2nd level child selection  (a selection showing only when another child section has been selected)
+* **.childSelection3** - class for a 3rd level child selection (a selection showing only when another 2nd child section has been selected)
+* **.childSelection4** - class for a 4th level child selection (a selection showing only when another 3rd child section has been selected)
 
 ### Button Styles
 * **#toggleButton** - id for the toggle button to toggle between advanced and basic
@@ -21,7 +30,7 @@ Each Component will have its own css file, page styles are done in the App.css f
 * **.cardContainerSummary** - class for the summary of the container
 * **.cardContainer** - class for the description of the container
 * **.selectedState** - !!passed to card and styled in card
-* **.textInput** - class for the text input fields of a card
+* **.textInput** - (styled in App.css)
 
 ### # Card Styles (src/Components/Card.css)
 * **.card** - class for the card
@@ -31,36 +40,28 @@ Each Component will have its own css file, page styles are done in the App.css f
 * **.selectedState** - class for the selected items
 
 ### # File Input Styles (src/Components/FileInput.css)
-* **.infoSection** - additional class for the styling the container component
 * **.fileInputButton** - class for the label(button) to add files
 * **.fileContainer** - class for the group of files
 * **.file_upload** - style for input field for file input (the label is used as the button, input field opacity is set to 0
+* **.infoSection** - (styled in App.css)
 
 ### # Price Styles (src/Components/Price.css)
 * **#price** - id for the price section
 * **#priceSymbol** - id for the price symbol
 * **#priceValue** - id for the price
-* **.infoSection** - additional class for the styling the container component
+* **.infoSection** - (styled in App.css)
 
 ### # Quote Info Styles (src/Components/QuoteInfo.css)
 * **#infoHeader** - id for the title for the quote info section
 * **#addInfoText** - id for additional info text section 
-* **.infoSection** - additional class for the styling the container component
 * **.textInput** - class for the text input field
+* **.infoSection** - (styled in App.css)
 
 ### # Quote Section Info Styles (src/Components/QuoteSection.css)
 * **#quoteSection** - id for the quote info section
 
 ### # User Input Styles (src/Components/UserInput.css)
 * **#submitButton** - id to style the submit button
-* **.infoSection** - additional class for the styling the container component
-* **.textInput** - class for the text input field
-
-Form Styles
-* **.infoSection** - class for containers for the different sections
-* **label** - element for the labels for the input fields
-* **.textInput** - class for the text input sections
-* **.addInfoText** - class for the additional info text input section (_also contains the .textInput class_)
-* **#quoteInfoHeader** - id for the quote info header
-* **ul** - element for the selection list
+* **.textInput** - (styled in App.css)
+* **.infoSection** - (styled in App.css)
 
